@@ -1,0 +1,1 @@
+"""B Scout — Schemas package."""
